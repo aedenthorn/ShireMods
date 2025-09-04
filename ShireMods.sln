@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoldMod", "GoldMod\GoldMod.csproj", "{4E65195A-9B86-47BF-9D44-B43F5308C09C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E65195A-9B86-47BF-9D44-B43F5308C09C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E65195A-9B86-47BF-9D44-B43F5308C09C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E65195A-9B86-47BF-9D44-B43F5308C09C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E65195A-9B86-47BF-9D44-B43F5308C09C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3F15532-9FC7-491F-9584-4BC0BE9BF721}
+	EndGlobalSection
+EndGlobal
